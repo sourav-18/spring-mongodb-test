@@ -1,0 +1,7 @@
+server:
+  port: 9292
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://invalidhost:1234/test
